@@ -1,3 +1,3 @@
-# Justin Jenkins — Portfolio
+# Justin Jenkins — Project Portfolio
 
-Project portfolio website.
+Projects in finance, M&A, AI and software architecture.
